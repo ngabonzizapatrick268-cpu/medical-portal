@@ -1,2 +1,16 @@
-# medical-portal
-This is a simple online medical checkup portal built with HTML, CSS, and JavaScript. It allows staff to enter patient details, record vital signs and BMI, generate reports, search patients, view summaries, and manage basic login access for a clinic-style demo website.
+# Medical Checkup Portal
+
+This project is a simple web-based medical checkup portal built with HTML, CSS, and JavaScript.
+
+## Deploy to GitHub Pages
+
+1. Create a new GitHub repository and upload these files.
+2. In the repository settings, open Pages.
+3. Select GitHub Actions as the source.
+4. Push the files to the main branch.
+5. GitHub Pages will publish the site automatically.
+
+## Notes
+
+- The portal uses browser storage, so records stay in the visitor's browser.
+- For a custom domain such as yourclinic.com, add the domain in GitHub Pages settings after deployment.

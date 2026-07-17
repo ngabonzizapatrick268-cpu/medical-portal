@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medical Checkup Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div id="loginSection" class="login-box">
+      <h2>Login</h2>
+      <label>Username<input type="text" id="username" /></label>
+      <label>Password<input type="password" id="password" /></label>
+      <button type="button" id="loginBtn">Login</button>
+      <p id="loginMessage"></p>
+    </div>
+
+    <div id="mainContent" class="hidden">
+    <div class="header-banner">
+      <img src="logo.png" alt="Medical Logo" class="logo" />
+      <div>
+        <h1>Medical Checkup Portal</h1>
+        <p>Welcome to the MBBS and DDS Health Checkup Program</p>
+        <p>Please enter the following information for each patient.</p>
+      </div>
+    </div>
+
+    <form id="patientForm">
+      <div class="grid">
+        <label>Patient ID<input type="text" id="patientId" required /></label>
+        <label>Name<input type="text" id="name" required /></label>
+        <label>Registration Number<input type="text" id="regNumber" required /></label>
+        <label>Gender<input type="text" id="gender" placeholder="M/F" required /></label>
+        <label>Age<input type="number" id="age" required /></label>
+        <label>Date of Checkup<input type="date" id="checkupDate" required /></label>
+        <label>Address<input type="text" id="address" required /></label>
+        <label>Phone Number<input type="tel" id="phone" required /></label>
+        <label>Emergency Contact<input type="tel" id="emergencyContact" required /></label>
+        <label>Doctor's Name<input type="text" id="doctorName" required /></label>
+      </div>
+
+      <h2>Vital Signs</h2>
+      <div class="grid">
+        <label>Systolic BP (mmHg)<input type="number" id="bp" step="0.1" required /></label>
+        <label>Temperature (°C)<input type="number" id="temperature" step="0.1" required /></label>
+        <label>Heart Rate (beats/min)<input type="number" id="heartRate" required /></label>
+        <label>Respiratory Rate (breaths/min)<input type="number" id="respiratoryRate" required /></label>
+        <label>Blood Sugar (mmol/L)<input type="number" id="bloodSugar" step="0.1" required /></label>
+      </div>
+
+      <h2>BMI</h2>
+      <div class="grid">
+        <label>Weight (kg)<input type="number" id="weight" step="0.1" required /></label>
+        <label>Height (m)<input type="number" id="height" step="0.01" required /></label>
+      </div>
+
+      <h2>Medical History</h2>
+      <div class="grid">
+        <label>Past Illnesses<textarea id="pastIllnesses" rows="2" placeholder="Enter past illnesses"></textarea></label>
+        <label>Allergies<textarea id="allergies" rows="2" placeholder="Enter allergies"></textarea></label>
+        <label>Current Medications<textarea id="currentMedications" rows="2" placeholder="Enter medications"></textarea></label>
+        <label>Family History<textarea id="familyHistory" rows="2" placeholder="Enter family history"></textarea></label>
+      </div>
+
+      <h2>Additional Notes</h2>
+      <div class="grid">
+        <label>Time of Arrival<input type="text" id="arrivalTime" placeholder="e.g. 08:30 AM" required /></label>
+        <label>Transfer to Other Hospital
+          <select id="transferHospital">
+            <option value="No">No</option>
+            <option value="Yes">Yes</option>
+          </select>
+        </label>
+        <label>Next Appointment<input type="date" id="nextAppointment" /></label>
+      </div>
+
+      <label>Comments<textarea id="comments" rows="3" placeholder="Enter comments here"></textarea></label>
+      <label>Prescription<textarea id="prescription" rows="3" placeholder="Enter prescription here"></textarea></label>
+
+      <div class="button-row">
+        <button type="submit">Submit Patient Record</button>
+        <button type="button" id="clearBtn">Clear Form</button>
+      </div>
+    </form>
+
+    <section id="reportSection" class="report hidden">
+      <h2>Patient Report</h2>
+      <div id="reportOutput"></div>
+      <button id="downloadBtn" type="button">Download Report</button>
+    </section>
+
+    <section class="summary">
+      <h2>Search Patient</h2>
+      <input type="text" id="searchInput" placeholder="Search by patient name" />
+      <button type="button" id="searchBtn">Search</button>
+      <div id="searchResult"></div>
+    </section>
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p id="summaryText">No records yet.</p>
+    </section>
+
+    <section class="summary">
+      <h2>All Patients Report</h2>
+      <div id="allReportsOutput"></div>
+      <button id="downloadAllBtn" type="button">Download All Reports</button>
+    </section>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Powered by NGABONZIZA Patrick</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
